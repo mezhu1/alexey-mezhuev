@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Межуев Алексей Евгеньевич — биографическая страница</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .photo-wrapper {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .photo-wrapper img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .value {
+            color: #333;
+        }
+
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Межуев Алексей Евгеньевич</h1>
+        
+        <div class="photo-wrapper">
+            <img src="https://via.placeholder.com/600x400?text=Фото+Алексея+Межуева" alt="Алексей Межуев">
+        </div>
+
+        <div class="info-grid">
+            <div class="label">Полное имя</div>
+            <div class="value">Межуев Алексей Евгеньевич</div>
+            
+            <div class="label">Дата рождения</div>
+            <div class="value">Не указана</div>
+            
+            <div class="label">Место рождения</div>
+            <div class="value">Коломна, Московская область</div>
+        </div>
+    </div>
+</body>
+</html>
